@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RewampUI — Footer</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="stage">
+    <footer class="footer-card" id="footer-card" data-theme="day" aria-label="Site footer">
+      <canvas id="scene-canvas"></canvas>
+
+      <div class="footer-bar">
+        <p class="footer-copy">© 2026 RewampUI. MIT licensed. Independently built by Palak.</p>
+
+        <div class="footer-right">
+          <nav class="footer-links" aria-label="Footer navigation">
+            <a href="#components" class="footer-link">Components</a>
+            <a href="#documentation" class="footer-link">Documentation</a>
+            <a href="#github" class="footer-link">GitHub</a>
+            <a href="#x" class="footer-link">X</a>
+          </nav>
+
+          <button id="theme-toggle" class="theme-pill" type="button" aria-label="Switch time of day theme">
+            <span class="pill-icon" aria-hidden="true">
+              <!-- Day: Sun -->
+              <svg class="icon-svg icon-day" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2" />
+                <path d="M12 20v2" />
+                <path d="m4.93 4.93 1.41 1.41" />
+                <path d="m17.66 17.66 1.41 1.41" />
+                <path d="M2 12h2" />
+                <path d="M20 12h2" />
+                <path d="m6.34 17.66-1.41 1.41" />
+                <path d="m19.07 4.93-1.41 1.41" />
+              </svg>
+              <!-- Dusk: Sunset -->
+              <svg class="icon-svg icon-dusk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 10V2" />
+                <path d="m16 6-4 4-4-4" />
+                <path d="m4.93 10.93 1.41 1.41" />
+                <path d="M2 18h2" />
+                <path d="M20 18h2" />
+                <path d="m19.07 10.93-1.41 1.41" />
+                <path d="M22 22H2" />
+                <path d="M16 18a4 4 0 0 0-8 0" />
+              </svg>
+              <!-- Night: Moon -->
+              <svg class="icon-svg icon-night" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+              </svg>
+            </span>
+            <span class="pill-label" id="pill-label">Day</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script defer src="./assets.js"></script>
+  <script defer src="./app.js"></script>
+</body>
+</html>
